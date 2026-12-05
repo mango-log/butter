@@ -6,10 +6,13 @@
 <title>브릭바이브릭</title>
 <style>
   body { font-family: -apple-system, "Apple SD Gothic Neo", sans-serif; background: #fefefe; color: #172846;
-         line-height: 1.6; margin: 0; padding: 20px 20px 40px; word-break: keep-all; }
-  main { max-width: 440px; margin: 0 auto; text-align: center; }
+         line-height: 1.6; margin: 0; padding: 20px 20px 24px; word-break: keep-all;
+         min-height: 100vh; min-height: 100svh; box-sizing: border-box; display: flex; flex-direction: column; }
+  main { width: 100%; max-width: 440px; margin: 0 auto; text-align: center; flex: 1; }
   img { display: block; width: 180px; height: 180px; margin: 0 auto; }
-  h1 { font-size: 26px; margin: 0 0 6px; }
+  h1 { font-size: 26px; margin: 0; }
+  .en { font-size: 13px; letter-spacing: .12em; opacity: .6; margin: 0 0 14px; }
+  footer { text-align: center; font-size: 12px; opacity: .5; margin-top: 32px; }
   p { margin: 0 0 24px; }
   .card { display: block; background: #fff; border: 2px solid #172846; border-radius: 12px; box-shadow: 0 4px 0 #172846;
           padding: 14px 16px; margin: 16px 0; color: inherit; text-decoration: none; text-align: left; }
@@ -21,6 +24,7 @@
 <main>
 <img src="brick-logo.png" alt="브릭바이브릭 로고">
 <h1>브릭바이브릭</h1>
+<p class="en">brickbybrick</p>
 <p>현업 기획자가 만드는<br>내가, 모두가 공감하는 서비스</p>
 
 <!-- 계정이 생기면: <div class="card">를 <a class="card" href="주소">로, </div>를 </a>로 바꾸고 "곧 열어요"를 계정 이름으로. -->
@@ -29,5 +33,6 @@
 <div class="card"><b>유튜브</b><span>곧 열어요</span></div>
 <a class="card" href="mailto:brickbybrick.apps@gmail.com"><b>문의 · 제안</b><span>brickbybrick.apps@gmail.com</span></a>
 </main>
+<footer>© 2026 brickbybrick. All rights reserved.</footer>
 </body>
 </html>
